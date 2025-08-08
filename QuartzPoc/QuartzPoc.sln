@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuartzPoc", "QuartzPoc.csproj", "{C7661BE4-E0EB-4270-877D-DDE0E89B2091}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C7661BE4-E0EB-4270-877D-DDE0E89B2091}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7661BE4-E0EB-4270-877D-DDE0E89B2091}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7661BE4-E0EB-4270-877D-DDE0E89B2091}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7661BE4-E0EB-4270-877D-DDE0E89B2091}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD79B4CD-7D0C-4F2C-A5C1-0314F2F2B079}
+	EndGlobalSection
+EndGlobal

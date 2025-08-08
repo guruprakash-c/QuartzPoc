@@ -1,0 +1,6 @@
+@QuartzPoc_HostAddress = http://localhost:5022
+
+GET {{QuartzPoc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
